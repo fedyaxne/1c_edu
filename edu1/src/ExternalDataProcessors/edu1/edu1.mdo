@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ExternalDataProcessor xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2312ff21-4289-4bb9-a0cb-e4d65b8425df">
+  <producedTypes>
+    <objectType typeId="fabcaef3-5e45-4408-8fa5-6a02282b8ec3" valueTypeId="9204f864-9a17-4630-829e-cab29ebf9db1"/>
+  </producedTypes>
+  <name>edu1</name>
+  <synonym>
+    <key>ru</key>
+    <value>Edu1</value>
+  </synonym>
+  <containedObjects classId="c3831ec8-d8d5-4f93-8a22-f9bfae07327f" objectId="7942d765-f257-4ad5-9a92-bcbedc89fdd0"/>
+  <defaultForm>ExternalDataProcessor.edu1.Form.Форма</defaultForm>
+  <forms uuid="8dc78cb1-b021-4f9d-a0db-3ea872cffb1c">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:ExternalDataProcessor>
